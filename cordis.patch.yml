@@ -1,0 +1,4 @@
+- insert:
+    - id: ct-training-copilot
+      name: ct-training-copilot
+      config: {}

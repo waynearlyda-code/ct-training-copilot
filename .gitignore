@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.log
+*.csv
+node_modules/
+coverage/
+.claude/

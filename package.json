@@ -1,0 +1,25 @@
+{
+  "name": "ct-training-copilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Citation-first CT classroom simulation with offline rule tools.",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "docs",
+    "skill"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}
